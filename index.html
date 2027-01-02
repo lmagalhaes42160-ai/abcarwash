@@ -42,15 +42,15 @@ nav img{height:52px;width:auto;background:#fffbfb;border-radius:10px;padding:2px
 nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;font-weight:500;font-size:15px}
 nav ul a{text-decoration:none}nav ul a:hover{color:var(--green)}
 nav .btn{min-height:42px;padding:0 18px;font-size:15px}
-html[data-v=accueil] [data-g]:not([data-g=accueil]),html[data-v=etapes] [data-g]:not([data-g=etapes]),html[data-v=faq] [data-g]:not([data-g=faq]),html[data-v=nous] [data-g]:not([data-g=nous]),html[data-v=parrainage] [data-g]:not([data-g=parrainage]),html[data-v=reserver] [data-g]:not([data-g=reserver]),html[data-v=resultats] [data-g]:not([data-g=resultats]),html[data-v=tarifs] [data-g]:not([data-g=tarifs]){display:none}
+html[data-v=accueil] [data-g]:not([data-g=accueil]),html[data-v=etapes] [data-g]:not([data-g=etapes]),html[data-v=faq] [data-g]:not([data-g=faq]),html[data-v=nous] [data-g]:not([data-g=nous]),html[data-v=parrainage] [data-g]:not([data-g=parrainage]),html[data-v=reserver] [data-g]:not([data-g=reserver]),html[data-v=resultats] [data-g]:not([data-g=resultats]),html[data-v=dessins] [data-g]:not([data-g=dessins]),html[data-v=tarifs] [data-g]:not([data-g=tarifs]){display:none}
 nav ul a{display:block;padding:10px 0;border-bottom:3px solid transparent}nav a[aria-current]{border-bottom-color:var(--yellow);font-weight:600}
 .burger{display:none}
-@media(max-width:960px){nav .btn{display:none}.burger{display:inline-flex;align-items:center;gap:10px;margin-left:auto;min-height:46px;padding:0 16px;border-radius:999px;border:0;background:var(--mint);color:var(--ink);font:600 16px Poppins,sans-serif;cursor:pointer}.burger i{width:20px;height:14px;border-block:3px solid;position:relative}.burger i::after{content:"";position:absolute;inset:2.500px 0 auto;height:3px;background:currentColor}
+@media(max-width:1180px){nav .btn{display:none}.burger{display:inline-flex;align-items:center;gap:10px;margin-left:auto;min-height:46px;padding:0 16px;border-radius:999px;border:0;background:var(--mint);color:var(--ink);font:600 16px Poppins,sans-serif;cursor:pointer}.burger i{width:20px;height:14px;border-block:3px solid;position:relative}.burger i::after{content:"";position:absolute;inset:2.500px 0 auto;height:3px;background:currentColor}
 nav ul{display:none;position:absolute;z-index:3;left:0;right:0;top:100%;margin:0;padding:6px max(5vw,16px) 14px;gap:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:var(--sh);font-size:18px}nav.open ul{display:block}nav ul li+li{border-top:1px solid var(--line)}nav ul a{padding:13px 0;border:0}nav a[aria-current]{color:var(--green)}nav.open .peek{display:none}}
 </style>
 <script>
 // quelle page montrer pour chaque #lien
-const PAGES={'haut': 'accueil', 'resultats': 'resultats', 'tarifs': 'tarifs', 'etapes': 'etapes', 'zone': 'etapes', 'parrainage': 'parrainage', 'nous': 'nous', 'reserver': 'reserver', 'faq': 'faq'};
+const PAGES={'haut': 'accueil', 'resultats': 'resultats', 'tarifs': 'tarifs', 'etapes': 'etapes', 'zone': 'etapes', 'parrainage': 'parrainage', 'nous': 'nous', 'dessins': 'dessins', 'reserver': 'reserver', 'faq': 'faq'};
 const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]||'accueil';page();
 </script>
 <nav aria-label="Navigation principale">
@@ -63,7 +63,8 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
       <li><a href="#tarifs">Tarifs</a></li>
       <li><a href="#etapes">Comment ça marche</a></li>
       <li><a href="#parrainage">Parrainage</a></li>
-      <li><a href="#nous">Qui on est</a></li>
+      <li><a href="#nous">Qui sommes-nous</a></li>
+      <li><a href="#dessins">Nos dessins</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
     <a class="btn main" href="#reserver">Réserver</a>
@@ -97,8 +98,8 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
 <header class="hero band" id="haut" data-g="accueil">
   <div class="wrap">
     <div>
-      <h1>On nettoie l'intérieur de votre voiture, chez vous</h1>
-      <p>Vous restez tranquille à la maison, on s'occupe de tout devant chez vous. On apporte notre matériel, vous n'avez qu'à nous ouvrir la voiture.</p>
+      <h1>Nous nettoyons l'intérieur de votre voiture, chez vous</h1>
+      <p>Vous restez tranquille à la maison, nous nous occupons de tout devant chez vous. Nous apportons notre matériel, vous n'avez qu'à nous ouvrir la voiture.</p>
       <ul class="tags">
         <li>Saint-Étienne et alentours</li>
         <li>Week-end et soirs en semaine</li>
@@ -130,7 +131,7 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
 .trust b{display:block;color:var(--ink);font-size:16px}.trust svg{flex:none;width:34px;height:34px;fill:var(--green)}
 @media(max-width:900px){.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.trust li{flex-direction:column;align-items:flex-start;gap:6px}}
 </style>
-<div class="trust" data-g="accueil"><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg><span><b>On se déplace</b>Sans frais en plus</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5l4 2-1 2-5-3V7z"/></svg><span><b>Environ 1h30</b>Par voiture</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 6h18v12H3zm9 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg><span><b>Vous payez après</b>Une fois le résultat vu</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2 4 5v6c0 5 3.500 9 8 11 4.500-2 8-6 8-11V5zm-1 13-4-4 1.500-1.500L11 12l5-5 1.500 1.500z"/></svg><span><b>Produits pros</b>Valet Pro et microfibres propres</span></li></ul></div>
+<div class="trust" data-g="accueil"><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg><span><b>Nous nous déplaçons</b>Sans frais en plus</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5l4 2-1 2-5-3V7z"/></svg><span><b>Environ 1h30</b>Par voiture</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 6h18v12H3zm9 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg><span><b>Vous payez après</b>Une fois le résultat vu</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2 4 5v6c0 5 3.500 9 8 11 4.500-2 8-6 8-11V5zm-1 13-4-4 1.500-1.500L11 12l5-5 1.500 1.500z"/></svg><span><b>Produits pros</b>Valet Pro et microfibres propres</span></li></ul></div>
 
 <style>
 #resultats .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:28px}
@@ -163,7 +164,7 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
       </figure>
       <figure class="ph">
         <div class="m"><img loading="lazy" src="img/eau_sale.jpg" alt="Bac d'aspirateur rempli d'eau sale après le nettoyage des tissus"><span class="t">La preuve</span></div>
-        <figcaption><b>Ce qui sort des sièges…</b>L'eau du bac après une seule voiture. On vous laisse imaginer.</figcaption>
+        <figcaption><b>Ce qui sort des sièges…</b>L'eau du bac après une seule voiture. Nous vous laissons imaginer.</figcaption>
       </figure>
     </div>
     <div class="more"><a class="btn main" href="#reserver">Je veux le même résultat</a><a class="btn alt" href="https://www.tiktok.com/@ab1car1wash">Voir notre TikTok</a><a class="btn alt" href="#tarifs">Voir les tarifs →</a></div>
@@ -193,7 +194,7 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
     <div class="extras">
       <span class="promo"><b>Offre de Noël :</b> -5 € sur votre 1er nettoyage, jusqu'au 1er février</span>
       <span><b>Paiement</b> une fois le service terminé</span>
-      <span><b>On accepte :</b> espèces, virement, Lydia, Wero, PayPal</span>
+      <span><b>Nous acceptons :</b> espèces, virement, Lydia, Wero, PayPal</span>
     </div>
   </div>
 </section>
@@ -212,9 +213,9 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
   <div class="wrap">
     <h2>Comment ça se passe</h2>
     <ol class="steps">
-      <li><h3>Vous nous écrivez</h3><p>Par le formulaire, par SMS, par téléphone ou en message privé sur TikTok ou Instagram. On répond vite (sauf si on est en plein nettoyage !).</p></li>
-      <li><h3>On passe chez vous</h3><p>Le week-end ou un soir de semaine, devant chez vous ou sur votre parking. On arrive avec tout le matériel.</p></li>
-      <li><h3>Vous récupérez votre voiture</h3><p>Compter environ 1h30. On fait le tour de la voiture ensemble, et vous payez seulement une fois le service terminé.</p></li>
+      <li><h3>Vous nous écrivez</h3><p>Par le formulaire, par SMS, par téléphone ou en message privé sur TikTok ou Instagram. Nous répondons vite (sauf si nous sommes en plein nettoyage !).</p></li>
+      <li><h3>Nous passons chez vous</h3><p>Le week-end ou un soir de semaine, devant chez vous ou sur votre parking. Nous arrivons avec tout le matériel.</p></li>
+      <li><h3>Vous récupérez votre voiture</h3><p>Compter environ 1h30. Nous faisons le tour de la voiture avec vous, et vous payez seulement une fois le service terminé.</p></li>
     </ol>
     <div class="need">
       <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--green)" d="M9 2v5H7v4a5 5 0 0 0 4 4.9V22h2v-6.1A5 5 0 0 0 17 11V7h-2V2h-2v5h-2V2z"/></svg>
@@ -243,10 +244,10 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
   <div class="wrap">
     <div>
       <h2>Où et quand venons-nous ?</h2>
-      <p class="lead">Saint-Étienne et ses alentours. Vous êtes un peu plus loin ? Demandez quand même, on trouve souvent une solution.</p>
+      <p class="lead">Saint-Étienne et ses alentours. Vous êtes un peu plus loin ? Demandez quand même, nous trouvons souvent une solution.</p>
       <div class="days" id="days"></div>
       <ul class="towns"><li>Saint-Étienne</li><li>Andrézieux-Bouthéon</li><li>Et les communes alentour</li></ul>
-      <p class="legend">En semaine, on vient uniquement le soir, car on travaille la journée.</p>
+      <p class="legend">En semaine, nous venons uniquement le soir, car nous travaillons la journée.</p>
     </div>
     <div class="map" role="img" aria-label="Zone d'intervention centrée sur Saint-Étienne">
       <div class="r"></div>
@@ -267,8 +268,8 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
 <section class="band" id="parrainage" data-g="parrainage">
   <div class="wrap">
     <div>
-      <h2>Vous parlez de nous ? On vous remercie</h2>
-      <p class="lead">On vous laisse une petite carte à la fin du nettoyage. Si l'un de vos potes réserve en donnant votre prénom, vous avez <b style="color:var(--ink)">-5 €</b> sur votre prochain nettoyage.</p>
+      <h2>Vous parlez de nous ? Nous vous remercions</h2>
+      <p class="lead">Nous vous laissons une petite carte à la fin du nettoyage. Si l'un de vos potes réserve en donnant votre prénom, vous avez <b style="color:var(--ink)">-5 €</b> sur votre prochain nettoyage.</p>
       <ul class="how"><li><b>1 pote ramené :</b> -5 € pour vous</li><li><b>5 potes ramenés :</b> votre prochain intérieur complet offert</li></ul>
       <p class="rules">L'avantage est valable une fois que votre pote a réglé son nettoyage.</p>
     </div>
@@ -288,11 +289,30 @@ const page=()=>document.documentElement.dataset.v=PAGES[location.hash.slice(1)]|
 <section class="band" id="nous" data-g="nous">
   <div class="wrap">
     <div><h2>Qui se cache derrière AB Car Wash ?</h2>
-    <p>On est deux potes de Saint-Étienne. Au début, on nettoyait les voitures de la famille, juste pour rendre service. À force d'entendre « franchement, c'est comme neuf », on a décidé de le proposer à tout le monde.</p>
-    <p>On n'est pas une grande entreprise : c'est nous deux qui venons, à chaque fois. On utilise des produits pros (Valet Pro), des microfibres propres pour chaque voiture, et on prend notre temps.</p>
-    <p>Si vous voulez nous voir à l'œuvre, on publie nos nettoyages sur TikTok et Instagram.</p></div>
-    <blockquote>Si quelque chose n'est pas bien fait, <span>on préfère le refaire.</span></blockquote>
+    <p>Nous sommes deux potes de Saint-Étienne. Au début, nous nettoyions les voitures de la famille, juste pour rendre service. À force d'entendre « franchement, c'est comme neuf », nous avons décidé de le proposer à tout le monde.</p>
+    <p>Nous ne sommes pas une grande entreprise : c'est nous deux qui venons, à chaque fois. Nous utilisons des produits pros (Valet Pro), des microfibres propres pour chaque voiture, et nous prenons notre temps.</p>
+    <p>Si vous voulez nous voir à l'œuvre, nous publions nos nettoyages sur TikTok et Instagram.</p></div>
+    <blockquote>Si quelque chose n'est pas bien fait, <span>nous préférons le refaire.</span></blockquote>
   </div>
+</section>
+
+<style>
+.dess{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.dess a{display:block;height:100%;background:#fff;color:#0a1533;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sh);text-decoration:none;transition:transform .15s}.dess a:hover{transform:translateY(-3px)}.dess a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.dess img{width:100%;height:auto}.dess b{display:block;padding:4px 16px 14px;font-size:16px;line-height:1.3}
+@media(max-width:900px){.dess{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}@media(max-width:520px){.dess{grid-template-columns:minmax(0,1fr)}}
+#dessins .suite{margin:28px 0 20px}#dessins details ul{margin:0 0 18px;padding-left:20px;color:var(--soft);font-size:14px;display:grid;gap:4px}
+#vue{border:0;padding:0;background:#fff;border-radius:18px;max-width:min(94vw,520px);max-height:92dvh;overflow:auto}#vue::backdrop{background:rgba(5,10,24,.8)}#vue img{width:100%;height:auto}#vue button{position:sticky;top:10px;float:right;margin:10px 10px -58px 0;z-index:1;width:48px;height:48px;border-radius:50%;border:0;background:#0a1533;color:#fff;font:600 22px Poppins,sans-serif;cursor:pointer}
+</style>
+<section class="band" id="dessins" data-g="dessins">
+  <div class="wrap">
+    <h2>Nous dessinons aussi des voitures</h2>
+    <p class="lead">Les voitures, nous les nettoyons, mais nous les dessinons aussi. Voici notre série de profils aux jantes dorées. Touchez un dessin pour voir l'affiche entière, et saluez Turbo, notre mascotte, assis sur chacune d'elles.</p>
+    <ul class="dess"><li><a href="img/dessins/gt3rs_affiche.webp" data-d="Porsche 911 GT3 RS"><img src="img/dessins/gt3rs.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Porsche 911 GT3 RS, jantes dorées"><b>Porsche 911 GT3 RS</b></a></li><li><a href="img/dessins/f40_affiche.webp" data-d="Ferrari F40"><img src="img/dessins/f40.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Ferrari F40, jantes dorées"><b>Ferrari F40</b></a></li><li><a href="img/dessins/performante_affiche.webp" data-d="Lamborghini Huracán Performante"><img src="img/dessins/performante.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Lamborghini Huracán Performante, jantes dorées"><b>Lamborghini Huracán Performante</b></a></li><li><a href="img/dessins/zonda_affiche.webp" data-d="Pagani Zonda 760"><img src="img/dessins/zonda.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Pagani Zonda 760, jantes dorées"><b>Pagani Zonda 760</b></a></li><li><a href="img/dessins/p1_affiche.webp" data-d="McLaren P1 GTR"><img src="img/dessins/p1.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : McLaren P1 GTR, jantes dorées"><b>McLaren P1 GTR</b></a></li><li><a href="img/dessins/gtr_affiche.webp" data-d="Nissan GT-R"><img src="img/dessins/gtr.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Nissan GT-R, jantes dorées"><b>Nissan GT-R</b></a></li><li><a href="img/dessins/gt3_affiche.webp" data-d="Porsche 911 GT3 Touring"><img src="img/dessins/gt3.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Porsche 911 GT3 Touring, jantes dorées"><b>Porsche 911 GT3 Touring</b></a></li><li><a href="img/dessins/scuderia_affiche.webp" data-d="Ferrari 430 Scuderia"><img src="img/dessins/scuderia.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Ferrari 430 Scuderia, jantes dorées"><b>Ferrari 430 Scuderia</b></a></li><li><a href="img/dessins/diablo_affiche.webp" data-d="Lamborghini Diablo GT"><img src="img/dessins/diablo.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Lamborghini Diablo GT, jantes dorées"><b>Lamborghini Diablo GT</b></a></li><li><a href="img/dessins/huayra_affiche.webp" data-d="Pagani Huayra BC"><img src="img/dessins/huayra.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Pagani Huayra BC, jantes dorées"><b>Pagani Huayra BC</b></a></li><li><a href="img/dessins/f1_affiche.webp" data-d="McLaren F1"><img src="img/dessins/f1.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : McLaren F1, jantes dorées"><b>McLaren F1</b></a></li><li><a href="img/dessins/sls_affiche.webp" data-d="Mercedes SLS AMG"><img src="img/dessins/sls.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Mercedes SLS AMG, jantes dorées"><b>Mercedes SLS AMG</b></a></li><li><a href="img/dessins/gt2rs_affiche.webp" data-d="Porsche 911 GT2 RS"><img src="img/dessins/gt2rs.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Porsche 911 GT2 RS, jantes dorées"><b>Porsche 911 GT2 RS</b></a></li><li><a href="img/dessins/veyron_affiche.webp" data-d="Bugatti Veyron Super Sport"><img src="img/dessins/veyron.webp" width="900" height="443" loading="lazy" alt="Dessin de profil : Bugatti Veyron Super Sport, jantes dorées"><b>Bugatti Veyron Super Sport</b></a></li></ul>
+    <div class="suite"><a class="btn main" href="https://www.abcarart.fr">Voir AB Car Art</a><a class="btn alt" href="#reserver">Réserver un nettoyage</a></div>
+    <details><summary>Crédits des dessins</summary><p>Ces dessins sont des adaptations de photos publiées sur Wikimedia Commons : redressées, passées en noir et blanc, puis redessinées. Chaque dessin est partagé sous la même licence que sa photo. Les marques citées appartiennent à leurs propriétaires, avec lesquels nous n'avons aucun lien.</p><ul><li>Porsche 911 GT3 RS : photo de <a href="https://commons.wikimedia.org/wiki/File:Black_Porsche_992_GT3_RS_in_Los_Gatos_dllu.jpg">Daniel Lu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Ferrari F40 : photo de <a href="https://commons.wikimedia.org/wiki/File:Red_Ferrari_F40_Side_View.jpg">MrWalkr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Lamborghini Huracán Performante : photo de <a href="https://commons.wikimedia.org/wiki/File:Vue_de_la_ligne_(2)_Huracán_Performante_in_Paris.jpg">Mathious Ier</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></li><li>Pagani Zonda 760 : photo de <a href="https://commons.wikimedia.org/wiki/File:Pagani_Zonda_760_Oliver_Edition_side.jpg">Bryan S</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>McLaren P1 GTR : photo de <a href="https://commons.wikimedia.org/wiki/File:2018_McLaren_P1_GTR_side.jpg">John Tiffin</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li><li>Nissan GT-R : photo de <a href="https://commons.wikimedia.org/wiki/File:Nissan_GT-R_side.jpg">Tony Hisgett</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li><li>Porsche 911 GT3 Touring : photo de <a href="https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_Touring_parked_in_San_Jose_dllu.jpg">Daniel Lu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Ferrari 430 Scuderia : photo de <a href="https://commons.wikimedia.org/wiki/File:Ferrari_F430_Scuderia_side_View_at_Chelsea_Auto_Legends_2012_(Ank_Kumar).jpg">Ank Kumar</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Lamborghini Diablo GT : photo de <a href="https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_GT_(side_view)_at_14th_Ibaraki_Vintage_Car_Show_(1).jpg">Aos.1905</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li><li>Pagani Huayra BC : photo de <a href="https://commons.wikimedia.org/wiki/File:2017_Pagani_Huayra_BC_Macchina_Volante_in_Greenwich,_right_side.jpg">Mr.choppers</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li>McLaren F1 : photo de <a href="https://commons.wikimedia.org/wiki/File:1995_McLaren_F1_in_Orange_Kandy,_right_side.jpg">Mr.choppers</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li><li>Mercedes SLS AMG : photo de <a href="https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_–_Seitenansicht,_10._August_2011,_Düsseldorf.jpg">M 93</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/">CC BY-SA 3.0 DE</a></li><li>Porsche 911 GT2 RS : photo de <a href="https://commons.wikimedia.org/wiki/File:Silver_Porsche_911_GT2_RS_in_Los_Gatos_dllu.jpg">Daniel Lu</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Bugatti Veyron Super Sport : photo de <a href="https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_side_view.jpg">Daytonaman955</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li></ul></details>
+  </div>
+  <dialog id="vue" aria-label="Affiche en grand"><button type="button" aria-label="Fermer">✕</button><img src="data:," alt=""></dialog>
 </section>
 
 <style>
@@ -322,7 +342,7 @@ textarea{min-height:90px;resize:vertical}
   <div class="wrap">
     <div>
       <h2>Réservez votre nettoyage</h2>
-      <p class="lead">Remplissez le formulaire : on reçoit votre demande directement et on vous rappelle. Vous pouvez aussi nous appeler ou nous envoyer un SMS.</p>
+      <p class="lead">Remplissez le formulaire : nous recevons votre demande directement et nous vous rappelons. Vous pouvez aussi nous appeler ou nous envoyer un SMS.</p>
       <ul class="contact">
         <li><a href="tel:+33648470686">Appel ou SMS <span>06 48 47 06 86</span></a></li>
         <li><a href="tel:+33662264076">Appel ou SMS <span>06 62 26 40 76</span></a></li>
@@ -341,12 +361,12 @@ textarea{min-height:90px;resize:vertical}
       <label class="full">Précisions (facultatif)<textarea id="msg" placeholder="Ex : poils de chien, tache de café sur le siège passager…"></textarea></label>
       <label class="check full promo"><input type="checkbox" id="first"> C'est mon 1er nettoyage avec AB Car Wash (offre de Noël : -5 € jusqu'au 1er février)</label>
       <label class="full">Code parrain (facultatif)<input id="parrain" placeholder="Le prénom de la personne qui vous a parlé de nous"></label>
-      <label class="check full"><input type="checkbox" id="ok" required> J'accepte qu'on me recontacte pour cette demande (vos informations ne servent qu'à cela).</label>
+      <label class="check full"><input type="checkbox" id="ok" required> J'accepte d'être recontacté pour cette demande (vos informations ne servent qu'à cela).</label>
       <div class="total"><span>Total estimé</span><b id="tot">25 €</b></div>
       <p class="err" id="err" role="alert"></p>
       <button class="btn main full" type="submit">Envoyer ma demande</button>
       <div class="done" id="done" aria-live="polite">
-        <div id="ok-msg"><b>C'est envoyé, merci !</b> On a bien reçu votre demande, on vous recontacte très vite pour caler le créneau.</div>
+        <div id="ok-msg"><b>C'est envoyé, merci !</b> Nous avons bien reçu votre demande et nous vous recontactons très vite pour caler le créneau.</div>
         <div id="ko-msg" hidden><b>L'envoi automatique n'a pas fonctionné.</b> Envoyez-nous votre demande par SMS, le message est déjà prêt :</div>
         <div id="fallback" hidden>
         <pre id="recap"></pre>
@@ -387,10 +407,10 @@ details p{margin:0 0 18px;color:var(--soft)}
 .suite{display:flex;flex-wrap:wrap;gap:12px;max-width:1180px;margin:auto}.fin{padding-block:0 clamp(36px,5vw,64px);padding-inline:max(5vw,16px)}.fin.top{padding-top:clamp(28px,4vw,48px)}
 @media(max-width:760px){footer .plan,footer .wrap>div>p{display:none}}
 </style>
-<section class="band" data-g="accueil"><div class="wrap"><ul class="acces"><li><a href="#resultats"><img src="img/audi_apres.jpg" alt=""><div><b>Avant / après</b>Nos photos et une vidéo</div></a></li><li><a href="#tarifs"><img src="img/clio_apres.jpg" alt=""><div><b>Tarifs</b>25 € tout compris</div></a></li><li><a href="#etapes"><img src="img/eau_sale.jpg" alt=""><div><b>Comment ça marche</b>Les étapes, où et quand</div></a></li><li><a href="#parrainage"><img class=d src="img/turbo_face_rire.png" alt=""><div><b>Parrainage</b>5 potes = 1 nettoyage offert</div></a></li><li><a href="#nous"><img src="img/hero_apres.jpg" alt=""><div><b>Qui on est</b>Deux potes de Saint-Étienne</div></a></li><li><a href="#faq"><img class=d src="img/turbo_face_oh.png" alt=""><div><b>Vos questions</b>Durée, paiement, prise…</div></a></li></ul></div></section>
+<section class="band" data-g="accueil"><div class="wrap"><ul class="acces"><li><a href="#resultats"><img src="img/audi_apres.jpg" alt=""><div><b>Avant / après</b>Nos photos et une vidéo</div></a></li><li><a href="#tarifs"><img src="img/clio_apres.jpg" alt=""><div><b>Tarifs</b>25 € tout compris</div></a></li><li><a href="#etapes"><img src="img/eau_sale.jpg" alt=""><div><b>Comment ça marche</b>Les étapes, où et quand</div></a></li><li><a href="#parrainage"><img class=d src="img/turbo_face_rire.png" alt=""><div><b>Parrainage</b>5 potes = 1 nettoyage offert</div></a></li><li><a href="#nous"><img src="img/hero_apres.jpg" alt=""><div><b>Qui sommes-nous</b>Deux potes de Saint-Étienne</div></a></li><li><a href="#faq"><img class=d src="img/turbo_face_oh.png" alt=""><div><b>Vos questions</b>Durée, paiement, prise…</div></a></li><li><a href="#dessins"><img src="img/dessins/gt3rs.webp" alt="" style="object-fit:contain;background:#fff"><div><b>Nos dessins</b>14 voitures de rêve</div></a></li></ul></div></section>
 <div class="fin top" data-g="tarifs"><div class="suite"><a class="btn main" href="#reserver">Réserver</a><a class="btn alt" href="#etapes">Comment ça marche →</a></div></div>
 <div class="fin top" data-g="etapes"><div class="suite"><a class="btn main" href="#reserver">Réserver</a><a class="btn alt" href="#parrainage">Le parrainage →</a></div></div>
-<div class="fin" data-g="parrainage"><div class="suite"><a class="btn main" href="#reserver">Réserver</a><a class="btn alt" href="#nous">Qui on est →</a></div></div>
+<div class="fin" data-g="parrainage"><div class="suite"><a class="btn main" href="#reserver">Réserver</a><a class="btn alt" href="#nous">Qui sommes-nous →</a></div></div>
 <div class="fin top" data-g="nous"><div class="suite"><a class="btn main" href="#reserver">Réserver</a><a class="btn alt" href="#faq">Vos questions →</a></div></div>
 <div class="fin" data-g="faq"><div class="suite"><a class="btn main" href="#reserver">Réserver</a></div></div>
 <style>
@@ -456,14 +476,14 @@ footer .wrap.legal{display:block;border-top:1px solid #24324d;margin-top:28px;pa
 
   ];
   const FAQ=[
-    ["Que comprend l'intérieur complet ?", "Tout l'intérieur : on aspire partout, coffre compris, puis on nettoie les tapis, les sièges en tissu, les plastiques, le tableau de bord, les vitres côté intérieur et les petits recoins."],
+    ["Que comprend l'intérieur complet ?", "Tout l'intérieur : nous aspirons partout, coffre compris, puis nous nettoyons les tapis, les sièges en tissu, les plastiques, le tableau de bord, les vitres côté intérieur et les petits recoins."],
     ["Combien de temps faut-il ?", "Environ 1h30. Il faut un peu plus de temps si la voiture est très sale ou s'il y a beaucoup de poils de chien."],
     ["Que dois-je préparer ?", "Une prise électrique à proximité. Si possible, retirez aussi vos affaires de la voiture avant notre arrivée."],
-    ["Jusqu'où venez-vous ?", "À Saint-Étienne et dans les communes alentour. Si vous habitez plus loin, demandez-nous : on étudie chaque demande."],
-    ["Quand êtes-vous disponibles ?", "Le samedi, le dimanche et le soir en semaine. On fixe l'heure ensemble."],
+    ["Jusqu'où venez-vous ?", "À Saint-Étienne et dans les communes alentour. Si vous habitez plus loin, demandez-nous : nous étudions chaque demande."],
+    ["Quand êtes-vous disponibles ?", "Le samedi, le dimanche et le soir en semaine. Nous fixons l'heure avec vous."],
     ["Comment fonctionne le parrainage ?", "Votre pote donne votre prénom quand il réserve. Une fois son nettoyage réglé, vous avez -5 € sur le vôtre. Au 5e pote, votre intérieur complet est offert."],
-    ["Comment puis-je payer ?", "Une fois le nettoyage terminé, quand vous avez vu le résultat. On accepte les espèces, le virement, Lydia, Wero et PayPal."],
-    ["Nettoyez-vous l'extérieur ?", "Pas encore. Pour l'instant, on nettoie uniquement l'intérieur, mais on y réfléchit."]
+    ["Comment puis-je payer ?", "Une fois le nettoyage terminé, quand vous avez vu le résultat. Nous acceptons les espèces, le virement, Lydia, Wero et PayPal."],
+    ["Nettoyez-vous l'extérieur ?", "Pas encore. Pour l'instant, nous nettoyons uniquement l'intérieur, mais nous y réfléchissons."]
   ];
   const $=id=>document.getElementById(id);
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -482,7 +502,7 @@ footer .wrap.legal{display:block;border-top:1px solid #24324d;margin-top:28px;pa
   document.querySelectorAll('[data-p]').forEach(a=>a.addEventListener('click',()=>{$('presta').value=a.dataset.p;calc()}));
 
   // pages : on change de page quand le #lien change
-  const NOMS={accueil:'',resultats:'Avant / après',tarifs:'Tarifs',etapes:'Comment ça marche',parrainage:'Parrainage',nous:'Qui on est',reserver:'Réserver',faq:'Questions'};
+  const NOMS={accueil:'',resultats:'Avant / après',tarifs:'Tarifs',etapes:'Comment ça marche',parrainage:'Parrainage',nous:'Qui sommes-nous',dessins:'Nos dessins',reserver:'Réserver',faq:'Questions'};
   const menu=document.querySelector('nav'),bg=$('burger');
   const ouvre=o=>{menu.classList.toggle('open',o);bg.setAttribute('aria-expanded',o)};
   bg.addEventListener('click',()=>ouvre(!menu.classList.contains('open')));
@@ -509,6 +529,11 @@ footer .wrap.legal{display:block;border-top:1px solid #24324d;margin-top:28px;pa
   // et il change de tête à chaque passage
   const tetes=['dents','rire','langue','oh','coin'].map(n=>{const i=new Image();i.src='img/turbo_face_'+n+'.png';return i.src});let nt=0;
   tt.addEventListener('animationiteration',()=>{place();tt.src=tetes[nt=(nt+1)%tetes.length]});
+
+  // dessins : l'affiche s'ouvre en grand par-dessus la page
+  const vue=$('vue'),vi=vue.querySelector('img');
+  document.querySelectorAll('[data-d]').forEach(a=>a.addEventListener('click',e=>{if(!vue.showModal)return;e.preventDefault();vi.src=a.href;vi.alt='Affiche : '+a.dataset.d;vue.showModal();vue.scrollTop=0}));
+  vue.addEventListener('click',e=>{if(e.target===vue||e.target.closest('button'))vue.close()});
 
   const ba=$('ba1'),r=$('ba1r');
   r.addEventListener('input',()=>ba.style.setProperty('--x',r.value+'%'));
